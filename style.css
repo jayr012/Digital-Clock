@@ -1,0 +1,79 @@
+/* Reset some default styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('https://i.pinimg.com/1200x/94/a6/a0/94a6a02148dfebbf83e3c1e25b49bdd4.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Place the canvas behind the content */
+}
+
+
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  position: relative; /* Keep this on top of the canvas */
+}
+
+.time-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: rgba(51, 51, 51, 0.5); /* Semi-transparent background for box */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+  min-width: 90px;
+  height: 120px;  /* Set a fixed height for symmetry */
+  text-align: center;
+  backdrop-filter: blur(10px); /* Apply blur effect to the background of the container */
+  border: 2px solid violet; /* Violet border around the box */
+}
+
+/* Day box style */
+#day {
+  font-size: 30px;
+  color: #ffcc00; /* Gold color for the day */
+  font-weight: bold;
+}
+
+/* Time (Hours, Minutes, Seconds) box styles */
+#hour-time, #minute-time, #second-time {
+  font-size: 60px;
+  color: #fff; /* White color for time */
+  font-weight: bold;
+}
+
+/* Ensuring the separator is vertically aligned with the time boxes */
+.separator {
+  color: #fff;
+  font-size: 60px;
+  font-weight: bold;
+  line-height: 120px;  /* Vertically align the separator with the boxes */
+}
+
+#hours, #minutes, #seconds {
+  font-weight: bold;
+}
